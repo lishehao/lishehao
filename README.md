@@ -24,32 +24,8 @@ Sole developer of the frequency-response bench program below.
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://lishehao.github.io/projects/auto-load-off-test/"><img src="assets/auto-poster.webp" alt="Auto-Load-off-Test demo"/></a>
+<a href="https://lishehao.github.io/projects/auto-load-off-test/"><img src="assets/auto-poster.webp" alt="Auto-Load-off-Test demo" width="560"/></a>
 
 **[Auto-Load-off-Test](https://github.com/lishehao/auto-load-off-test/tree/v0.1.0)**<br/>
 A Python/Tkinter bench program that steps a signal generator, captures each response on an oscilloscope, and computes gain and phase. It reads back the instruments' settings and warns when one is off.<br/>
 <sub>Intalight internship, 2025 (tag v0.1.0). Python · Tkinter · PyVISA · SCPI.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://lishehao.github.io/projects/ai-narrative-platform/"><img src="assets/tiny-poster.webp" alt="Tiny Stories demo"/></a>
-
-**[Tiny Stories](https://github.com/lishehao/RPG_Demo)**<br/>
-An interactive story system: one premise becomes a 12-turn story of choices or free actions, with saved sessions, replay, and a reviewer view of each turn's state.<br/>
-<sub>2026. <a href="https://lishehao.github.io/RPG_Demo/">Try it</a>.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://lishehao.github.io/batch-lab/"><img src="assets/batch-poster.webp" alt="batch. demo"/></a>
-
-**[batch.](https://github.com/lishehao/batch-lab)**<br/>
-An interactive 3D lesson about batching, waiting, and server scheduling.<br/>
-<sub>2026. <a href="https://lishehao.github.io/batch-lab/">Try the lesson</a>.</sub>
-</td>
-<td width="50%" valign="top">
-</td>
-</tr>
-</table>
